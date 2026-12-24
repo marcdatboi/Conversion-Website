@@ -1,0 +1,71 @@
+
+
+
+
+/* --- Unit Category --- */
+.unit-category {
+    display: flex;
+    background-color: #333333;
+    border-radius: 10px;
+    flex-direction: column;
+    padding: var(--small-padding);
+}
+
+.unit-category summary {
+    font-weight: 600;
+    color: #ffffff;
+    padding: 4px 8px;
+    cursor: pointer;
+}
+
+.unit-category summary::-webkit-details-marker {
+    display: none;
+}
+
+
+/* --- Unit Systems --- */
+.unit-system {
+    margin-top: 8px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    background-color: #404040;
+    border-radius: 8px;
+}
+
+.unit-system summary {
+    font-weight: 500;
+    color: #e0e0e0;
+    padding: 4px 8px;
+    cursor: pointer;
+}
+
+.unit-system summary::-webkit-details-marker {
+    display: none;
+}
+
+
+/* --- Unit Buttons --- */
+.unit-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+    padding-left: 12px;
+    margin-right: 12px;
+}
+
+.unit-buttons button {
+    background-color: #3d3d3d;
+    color: #ffffff;
+    border: 1px solid #555555;
+    border-radius: 6px;
+    padding: 6px 14px;
+    font-size: 0.9em;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.unit-buttons button:hover {
+    background-color: #555555;
+    border-color: #777777;
+}
