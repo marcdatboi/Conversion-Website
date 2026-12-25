@@ -3,9 +3,9 @@
 
 
 // Conversion factors to base unit for each unit
-const lengthToBase: Record<string, number> = {
+const lengthToBase: Record<string, number> = { // ex. 1cm == 10mm
   'Millimeter': 1, // base unit
-  'Centimeter': 10, // ex. 1cm == 10mm
+  'Centimeter': 10, // Metric
   'Meter': 1000,// Metric
   'Kilometer': 1000000, // Metric
   'Inch': 25.4, // U.S.
