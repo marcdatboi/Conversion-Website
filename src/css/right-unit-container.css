@@ -1,0 +1,25 @@
+
+
+
+
+#right-unit-converter-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--small-gap);
+    padding: var(--small-padding);
+    height: 100%;
+    width: 25%;
+    gap: var(--small-gap);
+    overflow-y: auto;
+    max-height: 700px;
+}
+
+/* Decoration */
+#right-unit-converter-container {
+    background-color: #2c2c2c;
+    border-radius: 5px;
+}
+
+#right-unit-converter-container * {
+    user-select: none;
+}

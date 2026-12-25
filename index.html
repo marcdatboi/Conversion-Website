@@ -14,6 +14,8 @@
    <link rel="stylesheet" href="src/css/left-unit-container.css">
    <link rel="stylesheet" href="src/css/central-layout.css">
    <link rel="stylesheet" href="src/css/unit-container.css">
+   <link rel="stylesheet" href="src/css/central-unit-container.css">
+   <link rel="stylesheet" href="src/css/right-unit-container.css">
 </head>
 
 <body>
@@ -111,10 +113,108 @@
 
         <div id="central-unit-converter-container">
             
+            <div class="unit-input-container">
+                <input type="number" placeholder="0">
+
+                <div id="measurement-1"><p>Select an</p></div>
+            </div>
+
+            <h1>=</h1>
+
+            <div class="unit-input-container">
+                <input type="number" placeholder="0">
+                <div id="measurement-2"><p>Option</p></div>
+            </div>
+
         </div>
 
         <div id="right-unit-converter-container">
-            
+
+            <details class="unit-category" style="visibility:hidden">
+                <summary>Length</summary>
+                <details class="unit-system">
+                    <summary>U.S. Customary</summary>
+                    <div class="unit-buttons">
+                        <button type="button">Inch</button>
+                        <button type="button">Foot</button>
+                        <button type="button">Yard</button>
+                        <button type="button">Mile</button>
+                    </div>
+                </details>
+
+                <details class="unit-system">
+                    <summary>Metric</summary>
+                    <div class="unit-buttons">
+                        <button type="button">Millimeter</button>
+                        <button type="button">Centimeter</button>
+                        <button type="button">Meter</button>
+                        <button type="button">Kilometer</button>
+                    </div>
+                </details>
+            </details>
+
+            <details class="unit-category" style="visibility:hidden">
+                <summary>Mass</summary>
+                <details class="unit-system">
+                    <summary>U.S. Customary</summary>
+                    <div class="unit-buttons">
+                        <button type="button">Ounce</button>
+                        <button type="button">Pound</button>
+                        <button type="button">Ton</button>
+                        <button type="button">Stone</button>
+                    </div>
+                </details>
+                <details class="unit-system">
+                    <summary>Metric</summary>
+                    <div class="unit-buttons">
+                        <button type="button">Milligram</button>
+                        <button type="button">Gram</button>
+                        <button type="button">Kilogram</button>
+                        <button type="button">Metric Ton</button>
+                    </div>
+                </details>
+            </details>
+
+            <details class="unit-category" style="visibility:hidden">
+                <summary>Volume</summary>
+                <details class="unit-system">
+                    <summary>U.S. Customary</summary>
+                    <div class="unit-buttons">
+                        <button type="button">Fluid Ounce</button>
+                        <button type="button">Cup</button>
+                        <button type="button">Pint</button>
+                        <button type="button">Gallon</button>
+                    </div>
+                </details>
+                <details class="unit-system">
+                    <summary>Metric</summary>
+                    <div class="unit-buttons">
+                        <button type="button">Milliliter</button>
+                        <button type="button">Liter</button>
+                        <button type="button">Cubic Meter</button>
+                    </div>
+                </details>
+            </details>
+
+            <details class="unit-category" style="visibility:hidden">
+                <summary>Time</summary>
+                <div class="unit-buttons">
+                    <button type="button">Second</button>
+                    <button type="button">Minute</button>
+                    <button type="button">Hour</button>
+                    <button type="button">Day</button>
+                </div>
+            </details>
+
+            <details class="unit-category" style="visibility:hidden">
+                <summary>Temperature</summary>
+                <div class="unit-buttons">
+                    <button type="button">Fahrenheit</button>
+                    <button type="button">Celsius</button>
+                    <button type="button">Kelvin</button>
+                </div>
+            </details>
+
         </div>
 
 

@@ -1,0 +1,56 @@
+
+
+
+
+#central-unit-converter-container {
+    display: flex;
+    width: 50%;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: var(--large-padding);
+
+    /* Debug */
+}
+
+.unit-input-container input {
+    outline: none;
+    width: 100%;
+    height: 50%;
+    border: none;
+    text-align: center;
+    background-color: #333333;
+}
+
+/* Hiding spinners */
+.unit-input-container input[type="number"]::-webkit-inner-spin-button,
+.unit-input-container input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+}
+
+.unit-input-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    height: 15%;
+    padding-top: var(--small-padding);
+    gap: var(--small-gap);
+    overflow: hidden;
+
+    background-color: #333333;
+    border-radius: 5px;
+    border: 2px solid #232023;
+    
+    /* Debug */
+    /* border: 2px solid orange; */
+}
+
+#measurement-1, #measurement-2 {
+    display: flex;
+    background-color: #232023;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 50%;
+}

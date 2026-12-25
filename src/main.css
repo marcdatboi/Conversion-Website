@@ -3,7 +3,7 @@
 
 
 :root {
-    --body-height: 1000px;
+    --body-height: 500px;
 
     /* Padding */
     --small-padding: 5px;
@@ -19,10 +19,13 @@
 
 body {
     display: flex;
+    justify-content: center;
+    align-items: center;
     height: var(--body-height);
+    padding: var(--large-padding);
 
     /* Debug */
-    border: 2px solid red;
+    /* border: 2px solid red; */
 }
 
 body * {
