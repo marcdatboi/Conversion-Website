@@ -19,10 +19,13 @@
     display: flex;
     width: 100%;
     justify-content: center;
+    align-items: center;
     padding: var(--small-padding);
+    height: 10%;
 
     border-radius: 10px;
     background-color: #2c2c2c;
+
 
     /* Debug */
     /* border: 2px solid pink; */

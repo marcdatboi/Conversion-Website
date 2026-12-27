@@ -128,7 +128,7 @@ export function updateFormula(isEnabled: boolean, measurement1: string, measurem
             formulaDisplay.innerText = `${b} = ${a} × ${z}`;
             console.log(`Formula: ${b} = ${a} × ${z} (${catName})`);
         } else {
-            formulaDisplay.innerText = '';
+            formulaDisplay.innerText = 'Formula Will Show Here...';
             console.log('Formula: no matching formula found');
         }
     }
