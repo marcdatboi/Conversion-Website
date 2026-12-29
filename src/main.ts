@@ -1,9 +1,9 @@
-import { initializeBaseUnitDropdowns } from "./ts/dropdown_menu_logic";
+import { initializeDropdowns } from "./ts/dropdown-menu-logic";
 import { updateMeasurements, updateFormula } from "./ts/input-logic";
 
 
 function main(): void {
-    initializeBaseUnitDropdowns();
+    initializeDropdowns();
     
     // Testing
     const input1 = document.getElementById("input1") as HTMLInputElement | undefined;
